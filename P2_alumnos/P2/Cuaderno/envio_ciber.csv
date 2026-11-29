@@ -47,7 +47,7 @@ M24Y0AX,normal
 8OAB31G,normal
 WVWRRH7,normal
 H4IBO0M,ddos
-AJW3S46,xss
+AJW3S46,scanning
 8SS4UWL,normal
 PQLDH5Y,backdoor
 BKNSPHC,normal
@@ -110,7 +110,7 @@ DZNHFV9,ddos
 NJ5W20Z,normal
 CSJHCVN,normal
 A1ZNQ6C,injection
-FZWAZ29,normal
+FZWAZ29,injection
 IRVO450,normal
 GSO7WLT,password
 CQGD3K6,normal
@@ -137,7 +137,7 @@ DHGPT82,normal
 9BSO421,normal
 UD1E19S,password
 IGFLFNP,normal
-4WJBJRS,xss
+4WJBJRS,ddos
 CDAI8E8,scanning
 NZ4C5H6,normal
 NQ9LBMR,dos
@@ -155,7 +155,7 @@ UR5INCJ,normal
 LOAUO5Z,normal
 ZTK0XYH,normal
 25A0N19,scanning
-RJHBU9E,injection
+RJHBU9E,xss
 D4L7CJ6,normal
 MYEFVVQ,password
 0KX7W6Q,mitm
@@ -176,7 +176,7 @@ JH74FMA,ddos
 DT9SIDL,password
 S9AON7I,normal
 KKPUO3R,normal
-A7PWZP6,mitm
+A7PWZP6,normal
 Y0H6SFQ,normal
 ZHBA6JY,ransomware
 7L4CXC8,normal
@@ -188,7 +188,7 @@ LSGL55H,mitm
 NOWORZL,normal
 BQPAZXR,xss
 EIWOK2V,mitm
-EFK63NF,normal
+EFK63NF,scanning
 14AZYDE,normal
 ARWYT41,xss
 YXPZZB1,normal
@@ -225,7 +225,7 @@ FGM7UJH,normal
 P3XP1GC,scanning
 W8MXVO6,injection
 TFSAE2D,ddos
-K1FSGWZ,normal
+K1FSGWZ,mitm
 6WWAI5W,backdoor
 ZOD0DYN,dos
 TDENV94,normal
@@ -254,7 +254,7 @@ A8RKJO8,xss
 1HHYKGT,xss
 JFWXUG6,normal
 147RYZ0,xss
-VFF336Y,xss
+VFF336Y,mitm
 KYHMVKS,normal
 H5DFJ30,backdoor
 JBJXU9B,normal
@@ -269,7 +269,7 @@ CND2YT0,injection
 4KXD9R1,normal
 CEN840L,ddos
 BD4WKXL,normal
-CB9L32V,xss
+CB9L32V,injection
 4IBUMXM,password
 9H26U3K,normal
 47Y342U,normal
@@ -284,7 +284,7 @@ KUWXZY9,scanning
 M7473Z9,password
 NORZRNN,normal
 EI6XEP6,normal
-Z1BMNOV,normal
+Z1BMNOV,mitm
 R7ZJXSU,dos
 XMIJE6U,normal
 U56ON9P,normal
@@ -299,7 +299,7 @@ ZGR159N,normal
 SXTISI8,normal
 HPP2WL2,normal
 99WQDTJ,scanning
-TJDH25Q,normal
+TJDH25Q,ddos
 59C0KO6,normal
 5MBN13M,normal
 BXRUS42,normal
@@ -387,7 +387,7 @@ IR82Y5W,normal
 6NCLFMX,backdoor
 KDQ7WR3,normal
 MICD83K,normal
-A9Y1NE3,xss
+A9Y1NE3,mitm
 BMX7JV3,scanning
 5G2VC1E,normal
 6H0UF32,normal
@@ -400,10 +400,10 @@ ROTVXNV,normal
 7QWV9J8,injection
 RV2P2YJ,dos
 515NQP6,normal
-IUTOQ3S,injection
+IUTOQ3S,xss
 FWYBKKE,normal
 PRVD42K,normal
-S36E42V,injection
+S36E42V,xss
 D4FKYSX,dos
 G8DY65V,normal
 IB9MGQ9,xss
@@ -454,7 +454,7 @@ OT2OVOF,dos
 4HIR2NE,ddos
 U9XPK4U,normal
 JFK8SFH,dos
-VTUXNAC,normal
+VTUXNAC,ddos
 I25X9BV,normal
 9FMFFR8,normal
 15ID15I,normal
@@ -589,7 +589,7 @@ ZDKKIBQ,password
 JV0ULXP,normal
 K1406NF,normal
 WANUQ3L,normal
-Y2PGZ3X,dos
+Y2PGZ3X,ddos
 YE1P7BZ,password
 IFGBHD7,normal
 WK4KO9D,xss
@@ -606,10 +606,10 @@ KB4ID7A,normal
 RPPPQY8,normal
 11CTY0B,xss
 57MUGM9,password
-0TB5I0J,normal
+0TB5I0J,ddos
 5NSEAH7,normal
 Z7MNJLG,mitm
-8EFO2NN,injection
+8EFO2NN,xss
 P5GKHYK,normal
 99CWKCH,normal
 BADT8HS,normal
@@ -640,7 +640,7 @@ CC61SBN,dos
 RV3DN57,normal
 FJNW4KM,normal
 GN73C9K,ransomware
-5V5SSMH,xss
+5V5SSMH,ddos
 L09EL0W,normal
 LHJYQPS,normal
 YZ1TC69,normal
@@ -702,7 +702,7 @@ ZNT02LS,normal
 4X4K3RD,normal
 WYWUQST,injection
 SV2D6JM,normal
-2QPFN1L,normal
+2QPFN1L,xss
 CE2XMIH,password
 GM1EKP3,injection
 HNDPSW0,ddos
@@ -724,7 +724,7 @@ AUYESLU,password
 1Z6NFXW,backdoor
 55QP0N7,normal
 6XLEKW6,normal
-QOEJBF5,injection
+QOEJBF5,mitm
 OU159WH,injection
 6TEKTTI,normal
 AZIIMGJ,normal
@@ -887,7 +887,7 @@ IRBKA0R,password
 OBY6IZM,backdoor
 H7Y39V1,normal
 YAT9Y65,normal
-BLG4D2T,normal
+BLG4D2T,mitm
 8KDPFXE,normal
 96KJGZV,normal
 CURZTI4,normal
@@ -905,7 +905,7 @@ KO8BXES,ddos
 VZG58Y1,password
 XX0ZCCO,normal
 7U3NFV0,normal
-IZTTYDB,ddos
+IZTTYDB,normal
 VG7P335,scanning
 I05XQE9,ddos
 X4477VE,xss
@@ -1023,7 +1023,7 @@ H88V7AX,normal
 FWYQ1IX,password
 DN1KDII,normal
 M1QVXHN,ransomware
-N1Q91ZJ,normal
+N1Q91ZJ,dos
 YOU30GZ,normal
 S4JTVK6,injection
 AR7TETK,normal
@@ -1193,7 +1193,7 @@ U0CL98F,scanning
 SZILJKZ,dos
 N982S0L,normal
 JCPEQ2P,normal
-NP6CW53,normal
+NP6CW53,ddos
 1XDLR4L,normal
 HBBKS41,normal
 GJWD71Q,xss
@@ -1263,7 +1263,7 @@ RMYLO6V,normal
 JGE5X53,normal
 Z9AHMIC,ddos
 92AK4J0,normal
-AXGTTRI,xss
+AXGTTRI,ddos
 12VAKKZ,normal
 WUD5DI5,normal
 YQX5WUB,scanning
@@ -1338,7 +1338,7 @@ Q5AWW0B,normal
 LQNLZ6Q,normal
 XCR5TVH,normal
 CZ662BW,normal
-BI32CL6,normal
+BI32CL6,ddos
 5P7MTGZ,normal
 38ZGGU6,normal
 P9KWA7R,normal
@@ -1437,7 +1437,7 @@ GGU4O76,normal
 RGXU1SS,normal
 F224YDC,normal
 QIXQMCQ,normal
-A1GBM80,normal
+A1GBM80,xss
 CS3OJFP,normal
 XRX8N9A,normal
 ZL4Z2JF,normal
@@ -1491,7 +1491,7 @@ RLUQ6OJ,normal
 KYC91BJ,normal
 1NDFDVV,scanning
 GM4JPAZ,normal
-54SI3JV,ddos
+54SI3JV,xss
 4GJ2Q79,password
 RS2WO9G,injection
 X41QZ2O,injection
@@ -1628,7 +1628,7 @@ A8716AT,normal
 GZCHBCA,normal
 Z5IGRBG,injection
 UMDOFOA,normal
-HH7BJ5X,xss
+HH7BJ5X,ddos
 RQAJ87M,normal
 DZR4AQN,scanning
 VAAJGTY,scanning
@@ -1643,7 +1643,7 @@ RI81BXA,normal
 XOJ4B2H,mitm
 IW09YLP,normal
 4ARBSXD,normal
-YDUKVFI,xss
+YDUKVFI,mitm
 XD4IQ4L,dos
 LNOJNJY,normal
 DZDGFYF,normal
@@ -1685,7 +1685,7 @@ CH5H2HV,password
 GP5VRVU,normal
 7VFMN63,normal
 POJ0WL0,normal
-FXGB1CA,mitm
+FXGB1CA,normal
 JP9C3QG,normal
 3TB15NK,ransomware
 IDGG0X6,normal
@@ -1694,7 +1694,7 @@ K6WGU00,normal
 BHUY932,normal
 GHMKPV6,normal
 E9SJNG0,normal
-ZS6900I,xss
+ZS6900I,injection
 1X83ZPZ,normal
 R99WVZN,dos
 PR2W22L,normal
@@ -1753,7 +1753,7 @@ LT6AKIK,mitm
 PL6QW8W,backdoor
 908AN3U,xss
 0PQG4EA,normal
-UEU0D2G,xss
+UEU0D2G,ddos
 WG6MNKI,dos
 2B4WKUX,normal
 9EYIA6R,normal
@@ -1823,11 +1823,11 @@ AMNF95X,injection
 RDMKPYY,dos
 FYGLJ5Y,normal
 OS1MHZF,normal
-58SYXPB,xss
+58SYXPB,normal
 RTX5MK7,normal
 1X4A9E0,normal
-13JP64Q,injection
-6WR6WFD,injection
+13JP64Q,normal
+6WR6WFD,mitm
 R1P8M9H,ddos
 JYHPE85,injection
 TMV2IZQ,normal
@@ -2012,7 +2012,7 @@ ZNJ07JA,normal
 4UZ1NW3,normal
 54L3OR1,normal
 D9G279H,normal
-18H4P6P,scanning
+18H4P6P,dos
 6ILNDZ5,scanning
 GLTIY46,dos
 LJD38BR,normal
@@ -2020,7 +2020,7 @@ XEJ9SB3,ddos
 NMDN1MQ,normal
 N5IFXY0,normal
 X2DYO2O,normal
-HUT05RT,normal
+HUT05RT,ddos
 FT8CBDQ,normal
 PQJJ60E,normal
 J7932QJ,injection
@@ -2086,11 +2086,11 @@ G3HHOLD,ransomware
 RPANVV6,xss
 16ITOE9,normal
 3XM6NG9,normal
-4J3YZOJ,injection
+4J3YZOJ,xss
 KUHL6MM,normal
 7222F8H,backdoor
 U6MR1AT,password
-6I5J8U2,mitm
+6I5J8U2,dos
 0VYK65J,normal
 EAP4RFT,normal
 PBB15PO,normal
@@ -2254,7 +2254,7 @@ L0GJX5F,injection
 UBEXU3T,mitm
 JEYG1JJ,xss
 P8VVA0R,normal
-3AU932E,xss
+3AU932E,injection
 VUKXIW8,password
 D01WNPW,normal
 CZVWSLI,normal
@@ -2265,7 +2265,7 @@ H6MD7Y7,backdoor
 WRYSCD8,password
 LTS2FBA,injection
 WUFKBYD,normal
-2XLTSAF,scanning
+2XLTSAF,dos
 BGRSLXN,scanning
 S9RW995,normal
 1SPJD6D,normal
@@ -2314,7 +2314,7 @@ A0YDVUA,xss
 HATOOYN,password
 O0RWH7G,normal
 YUDNGSR,injection
-V83TIKX,xss
+V83TIKX,ddos
 03C3WRG,password
 K10D484,normal
 W5TP84R,normal
@@ -2343,7 +2343,7 @@ HKHZ2NE,normal
 N6WU72S,scanning
 UVRTOJA,normal
 8X0L0EA,xss
-477MFHD,normal
+477MFHD,mitm
 627JPGF,normal
 6RB5U92,dos
 CHLD96B,xss
@@ -2447,7 +2447,7 @@ T016JK8,normal
 QJ4DXDY,normal
 IE04EXV,ddos
 VUOOXX3,normal
-SAR56B4,scanning
+SAR56B4,ransomware
 WH5IIW7,normal
 I7ERWAT,normal
 VRS3O2K,normal
@@ -2468,7 +2468,7 @@ XU71XCU,normal
 N98U2LR,password
 ZWMGU5E,normal
 LOTF6D5,normal
-SYZXDDU,normal
+SYZXDDU,mitm
 VYQLSZT,normal
 LOQHKO7,normal
 EM5GWG5,normal
@@ -2580,7 +2580,7 @@ WD9BGJB,normal
 143V6VM,scanning
 8NNY5W1,dos
 3SRUCR6,backdoor
-5UAQXJG,injection
+5UAQXJG,normal
 EQ180AS,ddos
 4KABWAX,ddos
 Q8ZDB2B,password
@@ -2615,7 +2615,7 @@ IJEK3YH,ransomware
 PNGF704,normal
 HBZU4AH,ransomware
 9FZ80CC,normal
-GJYZT13,xss
+GJYZT13,injection
 Q2NBA41,normal
 VO02N7W,mitm
 VYFZJSH,normal
@@ -2623,7 +2623,7 @@ OYCDLBU,normal
 KG2F3PH,normal
 IJ1BAPJ,normal
 DD82QFT,dos
-HFN3F4C,normal
+HFN3F4C,xss
 JMV1NKJ,normal
 T64ZZ3Z,ransomware
 RRW6V6G,ddos
@@ -2655,7 +2655,7 @@ T1Q1KYW,xss
 6PPST7I,normal
 46XY9DT,normal
 H2OCNWK,normal
-BJ5FIM0,xss
+BJ5FIM0,mitm
 UF7OGL1,normal
 I3F7UZO,normal
 80UTY6D,ddos
@@ -2683,7 +2683,7 @@ UAHA7AN,normal
 43YR5ZU,normal
 4QUGY8B,scanning
 25EH2CB,normal
-WP26ZTY,xss
+WP26ZTY,normal
 B6H01NR,normal
 SFTI431,normal
 GTPRVNA,injection
@@ -2716,11 +2716,11 @@ AL1TV22,injection
 OVQPCQQ,ddos
 LL4I1QD,normal
 BMC5GR9,xss
-2AZ030J,xss
+2AZ030J,mitm
 HZLTZC7,injection
 N65RFYV,xss
 WI0R787,normal
-4KXWD6G,normal
+4KXWD6G,xss
 41ALFMM,normal
 WYCPC4D,injection
 5NL9E27,injection
@@ -2738,7 +2738,7 @@ WWBTQX1,normal
 QPOCKRE,normal
 OFVHG5W,dos
 0KKML42,normal
-J562E7X,normal
+J562E7X,mitm
 1NVEV73,dos
 BB3T8QH,normal
 A8WS3LJ,normal
@@ -2752,7 +2752,7 @@ B6N24K2,password
 WVAATRL,dos
 4PNDUR2,normal
 RJE2U85,dos
-JN2NRKO,ddos
+JN2NRKO,injection
 F2D3BKI,normal
 S936JO1,normal
 WQAZ39J,password
@@ -2802,7 +2802,7 @@ ALY5G3E,normal
 JN29HS3,normal
 8UWY5NI,normal
 LENJ82G,mitm
-NGW373E,scanning
+NGW373E,dos
 F88W6KT,normal
 WXTB9OO,normal
 52EODC7,normal
@@ -2856,7 +2856,7 @@ VJ62QLR,normal
 YAZ3SW9,normal
 CXMRPOD,scanning
 QVD0Q0R,normal
-9UVDQUO,xss
+9UVDQUO,scanning
 HSW0ICB,normal
 QTPJK5T,backdoor
 46R6INI,normal
@@ -2888,7 +2888,7 @@ BHXOCI3,normal
 9B153P4,normal
 LDRM75C,injection
 J98L113,backdoor
-1U1F8LA,backdoor
+1U1F8LA,xss
 3Z1E0FB,password
 73TSEU4,normal
 L0VI7J5,normal
@@ -3023,7 +3023,7 @@ O5F5U6A,xss
 VGXMIUS,xss
 8NDWR48,ddos
 YLXV13B,normal
-H9VYEV5,normal
+H9VYEV5,ddos
 TS0IQ6R,xss
 5H708SJ,normal
 23HI8UO,normal
@@ -3049,7 +3049,7 @@ QY6PSH9,scanning
 2JM4AWO,normal
 F1AM6RL,normal
 RG0VR1J,normal
-72QVYJS,xss
+72QVYJS,mitm
 7259CZZ,xss
 MVXEDAG,normal
 TN2F7LN,normal
@@ -3174,7 +3174,7 @@ I9OQ6RW,normal
 UUWT0B7,normal
 K5GM5S9,normal
 A2XF9MR,normal
-GWC3FU9,xss
+GWC3FU9,injection
 TNVWY16,normal
 PBVKFN6,normal
 BFWGQTA,normal
@@ -3266,7 +3266,7 @@ ALRJ66P,normal
 W3PSV7A,normal
 030TR5W,normal
 WZQREWV,normal
-DHKMH58,normal
+DHKMH58,mitm
 P9MYG2Y,dos
 4CKO5BV,normal
 Z1ICQIL,ddos
@@ -3292,16 +3292,16 @@ M8RPVKM,normal
 3FTJKKD,normal
 4FVZSWQ,backdoor
 X0P3YCX,normal
-S2KMKUH,xss
+S2KMKUH,ransomware
 O5K1HFF,injection
 PRQVVTK,normal
 02RCTRG,ddos
-U0WKUDQ,normal
+U0WKUDQ,password
 3ABDTRN,normal
 8SC4P4E,normal
 5RXAJCS,normal
 2IU4689,normal
-WERF97U,xss
+WERF97U,ddos
 H9W9TW4,injection
 DEVBQMT,normal
 6XBXFUH,normal
@@ -3383,7 +3383,7 @@ IJ812MX,password
 KJBJEUH,normal
 GNNGVUQ,normal
 ZHDD4L2,normal
-V4YVOBP,password
+V4YVOBP,injection
 FJ2BXSW,normal
 L9FYNGF,injection
 T2WYZ3N,ddos
@@ -3479,7 +3479,7 @@ VTN5GZ6,password
 XHBTPW5,normal
 XZLRS5T,ddos
 YJD2BIE,ddos
-4M8NXG4,ddos
+4M8NXG4,normal
 UC0K9HE,normal
 NBHVIYE,normal
 J6KJ1RL,scanning
@@ -3614,7 +3614,7 @@ MS9MQAD,normal
 WG6TYI7,normal
 BGU6EKL,normal
 ACOKKEZ,dos
-3GAL5GB,xss
+3GAL5GB,mitm
 IGG3H8M,dos
 N6QFCT2,normal
 GTAKFY9,normal
@@ -3683,7 +3683,7 @@ GZQ3A8M,normal
 3DCZOXV,normal
 8AU6NQG,ddos
 8EDSI0W,normal
-AWM02JR,mitm
+AWM02JR,scanning
 OSSQCNS,normal
 GP63SPX,normal
 3SREKBG,normal
@@ -3778,7 +3778,7 @@ ITJ1QRJ,normal
 1HL8274,password
 UL6XESF,xss
 785JUFH,scanning
-HJ6H7M8,injection
+HJ6H7M8,mitm
 7HOBJ9S,normal
 M6V6SIF,dos
 WF7HIFJ,normal
@@ -3891,9 +3891,9 @@ LDOPKAH,xss
 YXTQ52S,mitm
 LW8GP9Z,normal
 1FVSLRG,normal
-5A9ZCHQ,password
+5A9ZCHQ,injection
 AVNH6JY,normal
-AH8N84E,injection
+AH8N84E,ddos
 KM0JNNV,normal
 LGJQH3G,scanning
 V00SN1M,password
@@ -3946,7 +3946,7 @@ RQ05YBJ,normal
 202E7Z9,normal
 4TMG28P,normal
 7LAVHEU,normal
-WHA4JMY,mitm
+WHA4JMY,dos
 QR1QNQK,password
 D2NXAHW,scanning
 NJ7H8UX,xss
@@ -3976,7 +3976,7 @@ N2YIFYT,ransomware
 Q8VH9TF,normal
 JFK9CNW,normal
 1F52TVR,normal
-67HJY80,ddos
+67HJY80,dos
 E0VCTQ0,normal
 KTOHJQP,normal
 3AGQV97,normal
@@ -3998,7 +3998,7 @@ BBIH7E7,normal
 1PJP63A,normal
 QXEJOHO,normal
 7SRVCDJ,ddos
-7LL41QG,xss
+7LL41QG,injection
 5X0LXQ0,password
 KIROYD0,normal
 CMKM6EO,backdoor
@@ -4059,7 +4059,7 @@ K2PYMUU,normal
 X36E62A,normal
 1KZH23F,normal
 4WTM7F0,normal
-5Y5T82Q,xss
+5Y5T82Q,injection
 0XJ8HDZ,normal
 IMAY9JZ,password
 6QBMECT,normal
@@ -4087,7 +4087,7 @@ A10YVDO,normal
 Q0RNVOK,normal
 NKD25U9,ddos
 DDVDXJ9,normal
-SFV2JC2,normal
+SFV2JC2,xss
 JAZT4V1,xss
 ROT7ZKM,normal
 ZVWYLYS,normal
@@ -4109,7 +4109,7 @@ PVXPUCA,normal
 2S9VJWJ,normal
 QQE1Q8S,ddos
 XYL7KC8,normal
-84M0AEL,normal
+84M0AEL,scanning
 2XX7GJP,normal
 TH3H7DL,password
 4F2V3AY,normal
@@ -4286,7 +4286,7 @@ HOP2HBY,dos
 X8OZ4PY,normal
 TBPKKAM,normal
 8IP3G39,scanning
-B0L4EF6,xss
+B0L4EF6,scanning
 6VYH4QB,dos
 DGTLBPW,injection
 2IMXQ98,normal
@@ -4379,7 +4379,7 @@ X9EIHIM,normal
 WGORQPQ,normal
 ASPXFFC,normal
 DV58WON,normal
-RZZ0LEE,xss
+RZZ0LEE,ddos
 645T1QA,normal
 6A7ITS8,dos
 YG3YAZV,normal
@@ -4494,7 +4494,7 @@ XTTH66F,normal
 UXMJL8V,ddos
 E4ZZSBB,normal
 CQ8XEF4,normal
-QE16FFL,xss
+QE16FFL,injection
 ATSAWDF,password
 T43UECF,normal
 JO0NCTV,dos
@@ -4527,7 +4527,7 @@ MUPBR8H,normal
 PNL09I7,xss
 9H07TXT,password
 ZGNN7FY,mitm
-L1EEAZD,ddos
+L1EEAZD,injection
 0UHYB3T,password
 X12QWV2,normal
 AAJ4RIM,ransomware
@@ -4579,12 +4579,12 @@ PO1X8SS,normal
 O33186I,injection
 FFUWKD7,normal
 KKOXS3F,scanning
-SLTJNMJ,xss
+SLTJNMJ,mitm
 8VDJTR3,normal
 GN0Z9W7,injection
 I7AC57Q,injection
 1WKT6EZ,normal
-QXYDFEG,normal
+QXYDFEG,scanning
 WAGT3EO,scanning
 U8VWUNJ,xss
 TSS4J19,normal
@@ -4725,7 +4725,7 @@ IKZIU0R,normal
 8D8X6WX,xss
 I2Y2Q5R,mitm
 9VBALJL,normal
-F2PHVNR,password
+F2PHVNR,normal
 PSDVE3D,normal
 Y5JY5W5,normal
 THKPXLY,normal
@@ -4762,7 +4762,7 @@ FN4HR5Y,normal
 18VDJFI,normal
 JF3IF84,xss
 EIJ9NC2,xss
-35QI1GQ,injection
+35QI1GQ,xss
 RER1ZSH,normal
 Y17WQAR,normal
 A0KNCGQ,normal
@@ -4824,7 +4824,7 @@ C7KW0ML,injection
 9PVPS9T,normal
 WSNW7Y3,dos
 6D4JR7A,scanning
-Y1F9LHJ,normal
+Y1F9LHJ,mitm
 IGEHTZ1,ransomware
 91AC0AS,normal
 F4VCEK5,normal
@@ -4858,7 +4858,7 @@ T5XV50C,normal
 WDEUSLX,normal
 6UAT590,normal
 0MQBK66,normal
-8YKL08C,mitm
+8YKL08C,normal
 FNT66BW,xss
 DQEGS1X,password
 2PQA9N9,injection
@@ -4918,7 +4918,7 @@ LB7ERH7,normal
 ABBZFLY,normal
 UQPPXKQ,normal
 4HWL3J8,normal
-N50JJYZ,mitm
+N50JJYZ,dos
 FO1Z9YP,normal
 C5XUD2Y,normal
 28W62WO,normal
@@ -4935,7 +4935,7 @@ TFLMIVA,normal
 QV8SKB3,backdoor
 E7WMRD3,injection
 OFRJOCX,normal
-K82TN0M,normal
+K82TN0M,ddos
 8LMEOLN,normal
 OHMLR6T,injection
 JMRCECE,normal
@@ -4995,7 +4995,7 @@ GTGQT96,scanning
 VYE0RKH,normal
 MJXFPDQ,backdoor
 04JQNM1,normal
-AOKQ562,xss
+AOKQ562,injection
 4UHOMZ6,xss
 QQBHE0X,normal
 HECHXE3,normal
